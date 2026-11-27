@@ -1,0 +1,9 @@
+{
+  "entity.foxraid.raider_maid": "袭击女仆",
+  "entity.foxraid.bomber_maid": "自爆女仆",
+  "item.foxraid.defuse_shears": "拆弹剪",
+  "item.foxraid.raider_spawn_egg": "袭击女仆刷怪蛋",
+  "item.foxraid.bomber_spawn_egg": "自爆女仆刷怪蛋",
+  "item.foxraid.archer_spawn_egg": "突袭弓箭女仆刷怪蛋",
+  "itemGroup.foxraid": "车万女仆：不死不休"
+}

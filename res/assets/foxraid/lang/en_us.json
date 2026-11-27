@@ -1,0 +1,9 @@
+{
+  "entity.foxraid.raider_maid": "Raider Maid",
+  "entity.foxraid.bomber_maid": "Bomber Maid",
+  "item.foxraid.defuse_shears": "Defuse Shears",
+  "item.foxraid.raider_spawn_egg": "Raider Maid Spawn Egg",
+  "item.foxraid.bomber_spawn_egg": "Bomber Maid Spawn Egg",
+  "item.foxraid.archer_spawn_egg": "Archer Maid Spawn Egg",
+  "itemGroup.foxraid": "Touhou Maid: Endless Hunt"
+}

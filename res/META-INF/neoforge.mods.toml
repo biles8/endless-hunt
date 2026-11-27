@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+    modId="foxraid"
+    version="1.5.14"
+    displayName="Touhou Maid: Endless Hunt"
+    authors="foxraid"
+    description='''Raid addon: revenge maids hunt players relentlessly, joined by corrupted wine foxes'''
+
+[[dependencies.foxraid]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.foxraid]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.foxraid]]
+    modId="touhou_little_maid"
+    type="required"
+    versionRange="[1.5.3,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.foxraid]]
+    modId="callresponse"
+    type="required"
+    versionRange="[2.2.5,)"
+    ordering="AFTER"
+    side="BOTH"
